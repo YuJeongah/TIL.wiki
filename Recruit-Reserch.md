@@ -249,3 +249,17 @@ Cross-functional 조직 내에서 소프트웨어 제품을 개발합니다.
 [APP]
 • Python Flask F/W REST API 구현
 • 윌라 Backoffice 및 멀티미디어 기반 대용량 콘텐츠 관리
+
+## According to research
+
+### 공통 자격요건(2개 이상)
+객체지향언어 운영 및 개발 경험 ,
+깃허브 포트폴리오 제출  ,
+DBMS 운영 및 개발경험 ,
+java spring 기반 개발 및 운영 경험 ,
+3년 이상 개발 경험
+
+### 공통 우대사항(2개 이상)
+관련학과 전공자 ,
+RESTful API 설계 및 개발 경험 ,
+DB , Cloud, git 등 협업툴 경험 ,
