@@ -159,3 +159,77 @@ Redis, Kafka 관련 경험자 우대
 함께 고민하고, 소통하며 문제를 찾아 해결하는 분
 ##### What to do
 e커머스 시스템 개발/운영
+
+#### 이마트
+##### Requirements
+해당 경력 2년차 이상 또는 이에 상응하는 업무 능력 보유
+데이터 분석 파이프라인 구축, 운영 경험
+서버/앱/웹로그 배치/실시간 입수 및 운영 경험
+Airflow 기반 ETL 구축 및 운영 경험
+Python/Java/Scala 중 하나이상의 언어에 능숙한 분
+중급이상 SQL skill
+##### Good to have
+AWS/GCP 등 멀티클라우드 (혹은 하이브리드) 분석환경 구축/시스템 운영경험
+준/실시간 스트리밍(Kafka/Spark Streaming/Kinesis 등) 데이터 파이프 구축 경험
+Google bigquery 사용 및 쿼리 최적화 경험
+Datadog 혹은 Elastic Stack(Elasticsearch, Kibana, Logstash) 사용 경험
+리테일 비지니스 및 앱 데이터 분석 시스템 개발 경험
+컴퓨터공학/전산학/정보공학/소프트웨어 등 관련 전공자 우대
+##### What to do
+모바일 앱 서비스 운영 시 생성되는 데이터 및 로그 데이터를 클라우드 환경에서 수집/가공/분석하여 대시보드 제공
+프로덕션 상용화 데이터 애플리케이션을 위한 데이터 파이프라인 개발
+
+
+#### 포커스미디어코리아
+##### Requirements
+Java, Python, Golang, JavaScript/TypeScript 등의 언어 사용에 익숙한 분을 찾습니다.
+Node.js, Spring framework, FastAPI 등의 프레임워크 경험이 있으신 분을 찾습니다.
+REST API에 대한 이해를 바탕으로 다양한 서비스와 연동 경험이 있으신 분을 찾습니다.
+새로운 경험을 위해 지속적 성장을 원하시는 분을 찾습니다.
+동료들과 지식을 공유하고 협업을 즐기시는 분을 찾습니다.
+##### Good to have
+AWS 등 클라우드가 제공하는 다양한 기술에 대한 이해가 깊으면 좋습니다.
+클라우드 기반 분산 환경에서의 개발 경험이 있으면 좋습니다.
+Serverless 패턴을 사용한 구현 경험이 있으면 좋습니다.
+Backend for Frontend 에 대한 이해와 경험이 있으면 좋습니다.
+GraphDB, 관계형 데이터베이스, NoSQL과 같이 다양한 데이터저장소에 대한 이해와 경험이 있으면 좋습니다.
+Spring Cloud/Resilience4j 와 같은 도구들이 제공하는 기능을 애플리케이션 구현에 적용해 보신 경험이 있으면 좋습니다.
+Kafka/Kinesis/SQS 등 Pub/Sub 및 이벤트 스트림 기반의 구현에 대한 이해와 경험이 있으면 좋습니다.
+오픈소스 기여 경험이 있으면 좋습니다.
+✔️ 포커스미디어코리아가 사용하고자 하는 기술
+
+NodeJS, Spring Boot, Spring Cloud
+AWS IoT Products, DocumentDB, GraphDB, RDS, Redis 등
+Backend For Frontend, Micro Services, Transcoding, Event Driven
+Cloud Native Technology
+##### What to do
+광고 방송 편성, 송출, 모니터링 부분을 자동화 합니다.
+엘레베이터TV 및 다양한 단말을 제어하는 API를 개발합니다.
+Salesforce, SAP Business byDesign 등 다양한 SaaS 서비스와 연계하는 API 를 개발합니다.
+클라우드 서비스 공급자가 제공하는 다양한 데이터 서비스 및 도구들을 활용하여 다양한 파트너와 연계하는 API 및 데이터모델을 개발합니다.
+Cross-functional 조직 내에서 소프트웨어 제품을 개발합니다.
+
+#### 윌라
+##### Requirements
+• 서버 API 개발 경력 5년 이상 또는 그에 준하는 역량 보유자
+• B2C 서비스 구축 및 운영 경험
+• 대용량 데이터처리, 멀티미디어 산업 등 첨단 기술의 실무 적용에 대한 관심
+• 주도적으로 자신의 일을 찾아 문제를 해결하고 개선하고자 하는 의지
+• 원활한 커뮤니케이션 능력
+##### Good to have
+• 관련학과(컴퓨터공학 등)  출신 우대
+• Python 언어에 대한 경험
+• 데이터 처리 배치 구현 경험
+• React 기반 간단한 프론트엔드 개발 가능
+##### What to do
+[Infra]
+• AWS Paas/Beanstalk, Lambda, EC2
+• DNS, S3, CDN/Cloud Front 설정 및 모니터링
+
+[Database]
+• RDS(MySQL), ORM을 이용한 서비스개발
+• Redis 메모리 캐쉬 및 성능개선
+
+[APP]
+• Python Flask F/W REST API 구현
+• 윌라 Backoffice 및 멀티미디어 기반 대용량 콘텐츠 관리
